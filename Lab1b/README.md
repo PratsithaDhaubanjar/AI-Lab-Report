@@ -42,3 +42,6 @@ true .
 
 15 ?- mother_in_law(gita,rohan).
 true.
+
+16 ?- aunt(sita,diya).
+true
