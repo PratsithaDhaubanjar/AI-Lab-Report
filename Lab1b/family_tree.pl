@@ -52,14 +52,6 @@ uncle(X,Y):-
     male(X),
     sibling(X,P),
     parent(P,Y).
-uncle(X,Y):-
-    male(X),
-    spouse(X,A),
-    aunt(A,Y).
-aunt(X,Y):-
-    female(X),
-    spouse(X,U),
-    uncle(U,Y).
 aunt(X,Y):-
     female(X),
     sibling(X,P),
